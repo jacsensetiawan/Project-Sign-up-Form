@@ -1,0 +1,53 @@
+*{
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 35%;
+    background-image: url(images/leafbg.jpg); 
+    background-size: cover;
+    background-position: center center;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.4);
+    height: 100px;
+    margin-top: 20vh;
+    margin-bottom: auto;
+}
+
+.logo img {
+    width: 60px;
+}
+
+@font-face {
+    font-family: "Norse";
+    src: url(fonts/norse/Norsebold.otf) format("opentype");
+}
+
+.logo p {
+    color: white;
+    font-size: 65px;
+    font-family: "Norse";
+}
+
+.credit {
+    color: rgb(203, 200, 200);
+    text-align: center;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.credit a {
+    color: rgb(203, 200, 200);
+}
