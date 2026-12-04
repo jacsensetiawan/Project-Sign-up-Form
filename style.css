@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
 *{
     margin: 0;
 }
@@ -82,7 +84,6 @@
     box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.15);
 }
 
-@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
 .form-container p {
     font-size : 1.2rem;
@@ -115,9 +116,22 @@
 .form-content input {
     width: 200px;
     height: 25px;
+    border: 1px solid #E5E7EB;
+}
+
+.form-content input:focus {
+    outline: none;
+    border: 2px solid blue;
+    box-shadow: 0 0 8px lightblue;
+}
+
+.form-content input[type="password"]:user-invalid {
+    border: 2px solid red;
+    box-shadow: 0 0 8px lightcoral;
 }
 
 form button {
+    outline: none;
     margin: 28px;
     padding: 8px 40px;
     border-radius: 7%;
